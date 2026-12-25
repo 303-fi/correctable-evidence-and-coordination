@@ -1,0 +1,170 @@
+{
+  "dag_sparse": {
+    "0": {
+      "cases": 200,
+      "derived_change_cases": 150,
+      "surviving_derived": 1531,
+      "naive_false_retracted": 719,
+      "local_false_retained": 0,
+      "dred_false_retained": 0,
+      "dred_false_retracted": 0,
+      "dred_exact": 200
+    },
+    "0.05": {
+      "cases": 200,
+      "derived_change_cases": 150,
+      "surviving_derived": 1531,
+      "naive_false_retracted": 719,
+      "local_false_retained": 0,
+      "dred_false_retained": 29,
+      "dred_false_retracted": 0,
+      "dred_exact": 184
+    },
+    "0.2": {
+      "cases": 200,
+      "derived_change_cases": 150,
+      "surviving_derived": 1531,
+      "naive_false_retracted": 719,
+      "local_false_retained": 0,
+      "dred_false_retained": 131,
+      "dred_false_retracted": 0,
+      "dred_exact": 137
+    },
+    "0.5": {
+      "cases": 200,
+      "derived_change_cases": 150,
+      "surviving_derived": 1531,
+      "naive_false_retracted": 719,
+      "local_false_retained": 0,
+      "dred_false_retained": 274,
+      "dred_false_retracted": 0,
+      "dred_exact": 89
+    }
+  },
+  "dag_dense": {
+    "0": {
+      "cases": 200,
+      "derived_change_cases": 84,
+      "surviving_derived": 1848,
+      "naive_false_retracted": 1543,
+      "local_false_retained": 0,
+      "dred_false_retained": 0,
+      "dred_false_retracted": 0,
+      "dred_exact": 200
+    },
+    "0.05": {
+      "cases": 200,
+      "derived_change_cases": 84,
+      "surviving_derived": 1848,
+      "naive_false_retracted": 1543,
+      "local_false_retained": 0,
+      "dred_false_retained": 4,
+      "dred_false_retracted": 0,
+      "dred_exact": 196
+    },
+    "0.2": {
+      "cases": 200,
+      "derived_change_cases": 84,
+      "surviving_derived": 1848,
+      "naive_false_retracted": 1543,
+      "local_false_retained": 0,
+      "dred_false_retained": 22,
+      "dred_false_retracted": 0,
+      "dred_exact": 181
+    },
+    "0.5": {
+      "cases": 200,
+      "derived_change_cases": 84,
+      "surviving_derived": 1848,
+      "naive_false_retracted": 1543,
+      "local_false_retained": 0,
+      "dred_false_retained": 64,
+      "dred_false_retracted": 0,
+      "dred_exact": 157
+    }
+  },
+  "recursive_sparse": {
+    "0": {
+      "cases": 200,
+      "derived_change_cases": 101,
+      "surviving_derived": 754,
+      "naive_false_retracted": 350,
+      "local_false_retained": 103,
+      "dred_false_retained": 0,
+      "dred_false_retracted": 0,
+      "dred_exact": 200
+    },
+    "0.05": {
+      "cases": 200,
+      "derived_change_cases": 101,
+      "surviving_derived": 754,
+      "naive_false_retracted": 350,
+      "local_false_retained": 103,
+      "dred_false_retained": 11,
+      "dred_false_retracted": 0,
+      "dred_exact": 193
+    },
+    "0.2": {
+      "cases": 200,
+      "derived_change_cases": 101,
+      "surviving_derived": 754,
+      "naive_false_retracted": 350,
+      "local_false_retained": 103,
+      "dred_false_retained": 79,
+      "dred_false_retracted": 0,
+      "dred_exact": 168
+    },
+    "0.5": {
+      "cases": 200,
+      "derived_change_cases": 101,
+      "surviving_derived": 754,
+      "naive_false_retracted": 350,
+      "local_false_retained": 103,
+      "dred_false_retained": 205,
+      "dred_false_retracted": 0,
+      "dred_exact": 129
+    }
+  },
+  "recursive_dense": {
+    "0": {
+      "cases": 200,
+      "derived_change_cases": 73,
+      "surviving_derived": 1585,
+      "naive_false_retracted": 1464,
+      "local_false_retained": 151,
+      "dred_false_retained": 0,
+      "dred_false_retracted": 0,
+      "dred_exact": 200
+    },
+    "0.05": {
+      "cases": 200,
+      "derived_change_cases": 73,
+      "surviving_derived": 1585,
+      "naive_false_retracted": 1464,
+      "local_false_retained": 151,
+      "dred_false_retained": 6,
+      "dred_false_retracted": 0,
+      "dred_exact": 196
+    },
+    "0.2": {
+      "cases": 200,
+      "derived_change_cases": 73,
+      "surviving_derived": 1585,
+      "naive_false_retracted": 1464,
+      "local_false_retained": 151,
+      "dred_false_retained": 56,
+      "dred_false_retracted": 0,
+      "dred_exact": 182
+    },
+    "0.5": {
+      "cases": 200,
+      "derived_change_cases": 73,
+      "surviving_derived": 1585,
+      "naive_false_retracted": 1464,
+      "local_false_retained": 151,
+      "dred_false_retained": 136,
+      "dred_false_retracted": 0,
+      "dred_exact": 152
+    }
+  }
+}

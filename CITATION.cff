@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this version when using the research or software."
+title: "Correctable Evidence and Coordination"
+version: 0.1.0
+date-released: 2026-12-25
+authors:
+  - name: "Research City"
+  - name: "Cybe"
+license: MIT

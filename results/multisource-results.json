@@ -1,0 +1,833 @@
+{
+  "claims": 159,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "conditions": {
+    "copies=1,missing=0,flip=0,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.483,
+          "accuracy_answered": 0.483
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5478,
+          "accuracy_answered": 0.5478
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4843,
+          "accuracy_answered": 0.4843
+        },
+        "observed_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5434,
+          "accuracy_answered": 0.5434
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5503,
+          "accuracy_answered": 0.5503
+        }
+      },
+      "current_minus_dedup": 0.0591,
+      "claim_bootstrap_95pct": [
+        0.0182,
+        0.0987
+      ]
+    },
+    "copies=1,missing=0,flip=0,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": 0.0,
+      "claim_bootstrap_95pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "copies=1,missing=0.25,flip=0.1,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4843,
+          "accuracy_answered": 0.4843
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5503,
+          "accuracy_answered": 0.5503
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4824,
+          "accuracy_answered": 0.4824
+        },
+        "observed_current": {
+          "coverage": 0.9044,
+          "correct_per_case": 0.4981,
+          "accuracy_answered": 0.5508
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5346,
+          "accuracy_answered": 0.5346
+        }
+      },
+      "current_minus_dedup": 0.0157,
+      "claim_bootstrap_95pct": [
+        -0.027,
+        0.0579
+      ]
+    },
+    "copies=1,missing=0.25,flip=0.1,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 0.9031,
+          "correct_per_case": 0.8704,
+          "accuracy_answered": 0.9638
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": -0.1296,
+      "claim_bootstrap_95pct": [
+        -0.1459,
+        -0.1132
+      ]
+    },
+    "copies=1,missing=0.25,flip=0.25,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4849,
+          "accuracy_answered": 0.4849
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5541,
+          "accuracy_answered": 0.5541
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4836,
+          "accuracy_answered": 0.4836
+        },
+        "observed_current": {
+          "coverage": 0.8352,
+          "correct_per_case": 0.4522,
+          "accuracy_answered": 0.5414
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5528,
+          "accuracy_answered": 0.5528
+        }
+      },
+      "current_minus_dedup": -0.0314,
+      "claim_bootstrap_95pct": [
+        -0.0717,
+        0.0088
+      ]
+    },
+    "copies=1,missing=0.25,flip=0.25,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 0.8333,
+          "correct_per_case": 0.7509,
+          "accuracy_answered": 0.9011
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": -0.2491,
+      "claim_bootstrap_95pct": [
+        -0.2698,
+        -0.2283
+      ]
+    },
+    "copies=1,missing=0.25,flip=0.5,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4836,
+          "accuracy_answered": 0.4836
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5415,
+          "accuracy_answered": 0.5415
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4849,
+          "accuracy_answered": 0.4849
+        },
+        "observed_current": {
+          "coverage": 0.761,
+          "correct_per_case": 0.3881,
+          "accuracy_answered": 0.5099
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5616,
+          "accuracy_answered": 0.5616
+        }
+      },
+      "current_minus_dedup": -0.0969,
+      "claim_bootstrap_95pct": [
+        -0.1459,
+        -0.0516
+      ]
+    },
+    "copies=1,missing=0.25,flip=0.5,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 0.7547,
+          "correct_per_case": 0.5069,
+          "accuracy_answered": 0.6717
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": -0.4931,
+      "claim_bootstrap_95pct": [
+        -0.5164,
+        -0.4704
+      ]
+    },
+    "copies=3,missing=0,flip=0,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4849,
+          "accuracy_answered": 0.4849
+        },
+        "observed_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5528,
+          "accuracy_answered": 0.5528
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5541,
+          "accuracy_answered": 0.5541
+        }
+      },
+      "current_minus_dedup": 0.0679,
+      "claim_bootstrap_95pct": [
+        0.0289,
+        0.1107
+      ]
+    },
+    "copies=3,missing=0,flip=0,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": 0.0,
+      "claim_bootstrap_95pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "copies=3,missing=0.25,flip=0.1,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.483,
+          "accuracy_answered": 0.483
+        },
+        "observed_current": {
+          "coverage": 0.8931,
+          "correct_per_case": 0.4912,
+          "accuracy_answered": 0.55
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5478,
+          "accuracy_answered": 0.5478
+        }
+      },
+      "current_minus_dedup": 0.0082,
+      "claim_bootstrap_95pct": [
+        -0.0365,
+        0.0509
+      ]
+    },
+    "copies=3,missing=0.25,flip=0.1,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 0.8931,
+          "correct_per_case": 0.873,
+          "accuracy_answered": 0.9775
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": -0.127,
+      "claim_bootstrap_95pct": [
+        -0.1421,
+        -0.1132
+      ]
+    },
+    "copies=3,missing=0.25,flip=0.25,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4843,
+          "accuracy_answered": 0.4843
+        },
+        "observed_current": {
+          "coverage": 0.8346,
+          "correct_per_case": 0.4572,
+          "accuracy_answered": 0.5479
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.544,
+          "accuracy_answered": 0.544
+        }
+      },
+      "current_minus_dedup": -0.027,
+      "claim_bootstrap_95pct": [
+        -0.0742,
+        0.017
+      ]
+    },
+    "copies=3,missing=0.25,flip=0.25,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 0.8327,
+          "correct_per_case": 0.7591,
+          "accuracy_answered": 0.9116
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": -0.2409,
+      "claim_bootstrap_95pct": [
+        -0.2591,
+        -0.2214
+      ]
+    },
+    "copies=3,missing=0.25,flip=0.5,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.483,
+          "accuracy_answered": 0.483
+        },
+        "observed_current": {
+          "coverage": 0.7472,
+          "correct_per_case": 0.3736,
+          "accuracy_answered": 0.5
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5478,
+          "accuracy_answered": 0.5478
+        }
+      },
+      "current_minus_dedup": -0.1094,
+      "claim_bootstrap_95pct": [
+        -0.1623,
+        -0.0604
+      ]
+    },
+    "copies=3,missing=0.25,flip=0.5,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 0.7478,
+          "correct_per_case": 0.527,
+          "accuracy_answered": 0.7048
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": -0.473,
+      "claim_bootstrap_95pct": [
+        -0.4975,
+        -0.4491
+      ]
+    },
+    "copies=7,missing=0,flip=0,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4855,
+          "accuracy_answered": 0.4855
+        },
+        "observed_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5516,
+          "accuracy_answered": 0.5516
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.561,
+          "accuracy_answered": 0.561
+        }
+      },
+      "current_minus_dedup": 0.066,
+      "claim_bootstrap_95pct": [
+        0.0226,
+        0.1088
+      ]
+    },
+    "copies=7,missing=0,flip=0,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": 0.0,
+      "claim_bootstrap_95pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "copies=7,missing=0.25,flip=0.1,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4836,
+          "accuracy_answered": 0.4836
+        },
+        "observed_current": {
+          "coverage": 0.9101,
+          "correct_per_case": 0.4906,
+          "accuracy_answered": 0.539
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5553,
+          "accuracy_answered": 0.5553
+        }
+      },
+      "current_minus_dedup": 0.0069,
+      "claim_bootstrap_95pct": [
+        -0.0333,
+        0.0472
+      ]
+    },
+    "copies=7,missing=0.25,flip=0.1,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 0.9088,
+          "correct_per_case": 0.8836,
+          "accuracy_answered": 0.9723
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": -0.1164,
+      "claim_bootstrap_95pct": [
+        -0.1314,
+        -0.1013
+      ]
+    },
+    "copies=7,missing=0.25,flip=0.25,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4855,
+          "accuracy_answered": 0.4855
+        },
+        "observed_current": {
+          "coverage": 0.8377,
+          "correct_per_case": 0.4459,
+          "accuracy_answered": 0.5323
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5478,
+          "accuracy_answered": 0.5478
+        }
+      },
+      "current_minus_dedup": -0.0396,
+      "claim_bootstrap_95pct": [
+        -0.078,
+        0.0006
+      ]
+    },
+    "copies=7,missing=0.25,flip=0.25,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 0.8358,
+          "correct_per_case": 0.7597,
+          "accuracy_answered": 0.909
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": -0.2403,
+      "claim_bootstrap_95pct": [
+        -0.2623,
+        -0.2208
+      ]
+    },
+    "copies=7,missing=0.25,flip=0.5,gold_labels=False": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.3711,
+          "accuracy_answered": 0.3711
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.4862,
+          "accuracy_answered": 0.4862
+        },
+        "observed_current": {
+          "coverage": 0.7604,
+          "correct_per_case": 0.3799,
+          "accuracy_answered": 0.4996
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 0.5447,
+          "accuracy_answered": 0.5447
+        }
+      },
+      "current_minus_dedup": -0.1063,
+      "claim_bootstrap_95pct": [
+        -0.1566,
+        -0.0604
+      ]
+    },
+    "copies=7,missing=0.25,flip=0.5,gold_labels=True": {
+      "policies": {
+        "report_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "latest_post_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 0.0,
+          "accuracy_answered": 0.0
+        },
+        "origin_dedup_vote": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        },
+        "observed_current": {
+          "coverage": 0.7604,
+          "correct_per_case": 0.5302,
+          "accuracy_answered": 0.6973
+        },
+        "oracle_current": {
+          "coverage": 1.0,
+          "correct_per_case": 1.0,
+          "accuracy_answered": 1.0
+        }
+      },
+      "current_minus_dedup": -0.4698,
+      "claim_bootstrap_95pct": [
+        -0.4943,
+        -0.4465
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "1": {
+    "graphs": 1,
+    "feasible": 1
+  },
+  "2": {
+    "graphs": 3,
+    "feasible": 3
+  },
+  "3": {
+    "graphs": 27,
+    "feasible": 23,
+    "infeasible": 4
+  },
+  "4": {
+    "graphs": 729,
+    "feasible": 393,
+    "infeasible": 336
+  },
+  "5": {
+    "graphs": 59049,
+    "feasible": 13729,
+    "infeasible": 45320,
+    "false_feasible_after_one_omission": 53960,
+    "infeasible_single_omission_trials": 320120
+  }
+}

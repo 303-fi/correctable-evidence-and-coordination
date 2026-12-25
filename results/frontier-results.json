@@ -1,0 +1,198 @@
+{
+  "sparse": {
+    "none:0": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 229,
+      "false_retained": 200,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "none:1": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 229,
+      "false_retained": 200,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "none:3": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 229,
+      "false_retained": 200,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "none:6": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 229,
+      "false_retained": 200,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "random_frontier:0": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 229,
+      "false_retained": 200,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "random_frontier:1": {
+      "cases": 300,
+      "queries": 300,
+      "exact": 260,
+      "false_retained": 126,
+      "false_retracted": 0,
+      "closed_frontier": 31
+    },
+    "random_frontier:3": {
+      "cases": 300,
+      "queries": 827,
+      "exact": 272,
+      "false_retained": 72,
+      "false_retracted": 0,
+      "closed_frontier": 46
+    },
+    "random_frontier:6": {
+      "cases": 300,
+      "queries": 1580,
+      "exact": 282,
+      "false_retained": 36,
+      "false_retracted": 0,
+      "closed_frontier": 52
+    },
+    "reach_priority:0": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 229,
+      "false_retained": 200,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "reach_priority:1": {
+      "cases": 300,
+      "queries": 300,
+      "exact": 260,
+      "false_retained": 126,
+      "false_retracted": 0,
+      "closed_frontier": 31
+    },
+    "reach_priority:3": {
+      "cases": 300,
+      "queries": 827,
+      "exact": 272,
+      "false_retained": 72,
+      "false_retracted": 0,
+      "closed_frontier": 46
+    },
+    "reach_priority:6": {
+      "cases": 300,
+      "queries": 1580,
+      "exact": 279,
+      "false_retained": 47,
+      "false_retracted": 0,
+      "closed_frontier": 52
+    }
+  },
+  "dense": {
+    "none:0": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 273,
+      "false_retained": 118,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "none:1": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 273,
+      "false_retained": 118,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "none:3": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 273,
+      "false_retained": 118,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "none:6": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 273,
+      "false_retained": 118,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "random_frontier:0": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 273,
+      "false_retained": 118,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "random_frontier:1": {
+      "cases": 300,
+      "queries": 300,
+      "exact": 282,
+      "false_retained": 95,
+      "false_retracted": 0,
+      "closed_frontier": 4
+    },
+    "random_frontier:3": {
+      "cases": 300,
+      "queries": 892,
+      "exact": 285,
+      "false_retained": 75,
+      "false_retracted": 0,
+      "closed_frontier": 4
+    },
+    "random_frontier:6": {
+      "cases": 300,
+      "queries": 1780,
+      "exact": 290,
+      "false_retained": 55,
+      "false_retracted": 0,
+      "closed_frontier": 4
+    },
+    "reach_priority:0": {
+      "cases": 300,
+      "queries": 0,
+      "exact": 273,
+      "false_retained": 118,
+      "false_retracted": 0,
+      "closed_frontier": 0
+    },
+    "reach_priority:1": {
+      "cases": 300,
+      "queries": 300,
+      "exact": 282,
+      "false_retained": 95,
+      "false_retracted": 0,
+      "closed_frontier": 4
+    },
+    "reach_priority:3": {
+      "cases": 300,
+      "queries": 892,
+      "exact": 288,
+      "false_retained": 79,
+      "false_retracted": 0,
+      "closed_frontier": 4
+    },
+    "reach_priority:6": {
+      "cases": 300,
+      "queries": 1780,
+      "exact": 294,
+      "false_retained": 41,
+      "false_retracted": 0,
+      "closed_frontier": 4
+    }
+  }
+}

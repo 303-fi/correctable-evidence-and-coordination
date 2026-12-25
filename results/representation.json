@@ -1,0 +1,38 @@
+{
+  "nt,parse_normalization=True": {
+    "original_terms_missing": 6,
+    "exact_correct": 56,
+    "normalized_correct": 53,
+    "normalized_false_allow": 3
+  },
+  "nt,parse_normalization=False": {
+    "original_terms_missing": 0,
+    "exact_correct": 56,
+    "normalized_correct": 53,
+    "normalized_false_allow": 3
+  },
+  "turtle,parse_normalization=True": {
+    "original_terms_missing": 6,
+    "exact_correct": 56,
+    "normalized_correct": 53,
+    "normalized_false_allow": 3
+  },
+  "turtle,parse_normalization=False": {
+    "original_terms_missing": 6,
+    "exact_correct": 56,
+    "normalized_correct": 53,
+    "normalized_false_allow": 3
+  },
+  "json-ld,parse_normalization=True": {
+    "original_terms_missing": 6,
+    "exact_correct": 56,
+    "normalized_correct": 53,
+    "normalized_false_allow": 3
+  },
+  "json-ld,parse_normalization=False": {
+    "original_terms_missing": 6,
+    "exact_correct": 56,
+    "normalized_correct": 53,
+    "normalized_false_allow": 3
+  }
+}

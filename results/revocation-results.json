@@ -1,0 +1,86 @@
+{
+  "counts": {
+    "cases": 400,
+    "changed_cases": 400,
+    "descendant_delete_exact_cases": 43,
+    "descendant_delete_false_retained": 0,
+    "descendant_delete_false_retracted": 2367,
+    "local_support_prune_exact_cases": 305,
+    "local_support_prune_false_retained": 381,
+    "local_support_prune_false_retracted": 0,
+    "dred_complete_exact_cases": 400,
+    "dred_complete_false_retained": 0,
+    "dred_complete_false_retracted": 0,
+    "dred_missing_edges_exact_cases": 369,
+    "dred_missing_edges_false_retained": 84,
+    "dred_missing_edges_false_retracted": 0
+  },
+  "first_failures": {
+    "descendant_delete": {
+      "seed": 1,
+      "deleted": 2,
+      "false_retained": [],
+      "false_retracted": [
+        6,
+        7,
+        8,
+        9,
+        13,
+        15
+      ]
+    },
+    "local_support_prune": {
+      "seed": 7,
+      "deleted": 2,
+      "false_retained": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "false_retracted": []
+    },
+    "dred_missing_edges": {
+      "seed": 32,
+      "deleted": 4,
+      "false_retained": [
+        6,
+        11
+      ],
+      "false_retracted": []
+    }
+  },
+  "controls": {
+    "old": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "after": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "local_cycle_false_retention": [
+      4,
+      5
+    ]
+  },
+  "permissions": {
+    "read_at_4": true,
+    "read_at_5": false,
+    "revoked_edit": false,
+    "wrong_principal": false
+  }
+}
