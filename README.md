@@ -1,10 +1,18 @@
 # Correctable Evidence and Coordination
 
-Version 0.1.0 · Research programme: Research City
+Latest tagged release 0.1.0 · Research programme: Research City
 
 This collection connects source-aware evidence selection, permission under correction and finite coordination certificates. The dependency-revocation note provides a related bounded study.
 
-## Reading order
+## New research note · 29 December 2026
+
+[When should an AI abstain? Identical pairwise audits, opposite decisions](papers/05-when-should-an-ai-abstain.md) gives an exact counterexample for evaluating agreement across AI systems. Two worlds match on all six pairwise tables and three of the four three-variable tables. A rule acting on reported agreement earns +8 points per 100 opportunities in one world and loses 8 in the other, at identical coverage. The note identifies the missing measurement.
+
+[Try the problem alone](experiments/agreement/problem.json) · [Inspect both worlds](experiments/agreement/) · [Machine-readable description](experiments/agreement/metadata.json)
+
+Run `python3 -I -B experiments/agreement/verify.py` from the repository root. This check needs only the Python standard library. The result is mathematical. No model benchmark has been run for this note.
+
+## Reading order for v0.1.0
 
 1. [Source-aware correction](papers/01-source-aware-correction.md) reports contrastive-data experiments with synthetic versions and negative controls.
 2. [Permission under correction](papers/02-permission-under-correction.md) proposes an independently authored, blinded study. It reports no reader experiment.
@@ -13,7 +21,7 @@ This collection connects source-aware evidence selection, permission under corre
 
 The source of each claim, its assumptions and its limits are in the individual papers. We invite criticism and replication after release. No claim of independent replication is made.
 
-## Reproduction
+## Reproducing the v0.1.0 studies
 
 Use Python 3, NumPy and RDFLib in an environment you control. The recorded environment was Python 3.14.10, NumPy 2.5.5 and RDFLib 7.6.0. Other compatible versions may change floating-point results. No service is required.
 
