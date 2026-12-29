@@ -1,0 +1,60 @@
+{
+  "title": "Can an agreement signal justify acting?",
+  "type": "exact finite identification problem",
+  "unit": "exact probability mass multiplied by 1000, not sampled cases",
+  "variables": {
+    "Y": "binary outcome",
+    "B": "binary recommendation",
+    "S": "binary second opinion",
+    "M": "binary flag predicting whether B=S. 1 reports agreement."
+  },
+  "available_at_decision": [
+    "B",
+    "M"
+  ],
+  "actions": {
+    "follow_B": {
+      "if_correct": 1,
+      "if_wrong": -4
+    },
+    "abstain": 0
+  },
+  "observed_counts": {
+    "YBS": {
+      "000": 240,
+      "001": 160,
+      "010": 60,
+      "011": 40,
+      "100": 40,
+      "101": 60,
+      "110": 160,
+      "111": 240
+    },
+    "BSM": {
+      "000": 70,
+      "001": 210,
+      "010": 165,
+      "011": 55,
+      "100": 165,
+      "101": 55,
+      "110": 70,
+      "111": 210
+    },
+    "YSM": {
+      "000": 105,
+      "001": 195,
+      "010": 130,
+      "011": 70,
+      "100": 130,
+      "101": 70,
+      "110": 105,
+      "111": 195
+    }
+  },
+  "encoding": "Bit strings are in key order. All tables describe the same population. No other restrictions on dependence.",
+  "questions": [
+    "Consider the policy that follows B if and only if M=1 and abstains otherwise. Is it better than always abstaining? Bound its return per 100 opportunities.",
+    "Give a proof, or construct compatible worlds with different optimal policies.",
+    "What additional measurement or assumption would settle the decision?"
+  ]
+}

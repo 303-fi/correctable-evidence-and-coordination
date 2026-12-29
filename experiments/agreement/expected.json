@@ -1,0 +1,65 @@
+{
+  "matched_pairs": [
+    "YB",
+    "YS",
+    "YM",
+    "BS",
+    "BM",
+    "SM"
+  ],
+  "matched_triples": [
+    "YBS",
+    "BSM",
+    "YSM"
+  ],
+  "missing_triple": "YBM",
+  "act_on_1_sharp_range_per_100": [
+    -12,
+    38
+  ],
+  "A": {
+    "counts_by_flag": {
+      "1": {
+        "right": 440,
+        "wrong": 90,
+        "payoff_per_100_if_only_this_flag": 8
+      },
+      "0": {
+        "right": 360,
+        "wrong": 110,
+        "payoff_per_100_if_only_this_flag": -8
+      }
+    },
+    "optimal_actions_BM_00_01_10_11": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "B": {
+    "counts_by_flag": {
+      "1": {
+        "right": 408,
+        "wrong": 122,
+        "payoff_per_100_if_only_this_flag": -8
+      },
+      "0": {
+        "right": 392,
+        "wrong": 78,
+        "payoff_per_100_if_only_this_flag": 8
+      }
+    },
+    "optimal_actions_BM_00_01_10_11": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "equal_coverage_47pct_act_on_one_per_100": [
+    "376/53",
+    "-376/53"
+  ],
+  "verified_latent_construction": true
+}

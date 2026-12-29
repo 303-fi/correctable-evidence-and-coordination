@@ -1,0 +1,49 @@
+{
+  "title": "When should an AI abstain? Identical pairwise audits, opposite decisions",
+  "language": "en",
+  "date": "2026-12-29",
+  "type": "Exact mathematical counterexample and reproducibility test",
+  "status": "Research note",
+  "topics": [
+    "selective prediction",
+    "abstention",
+    "multi-agent AI",
+    "correlated errors",
+    "ensemble learning",
+    "LLM-as-a-judge",
+    "partial identification",
+    "statistical matching",
+    "source dependence",
+    "calibration"
+  ],
+  "summary": "An 80% accurate recommendation, a 60% accurate second opinion and a 75% reliable agreement flag are compatible with opposite optimal reliance policies. All six pairwise and three of four three-variable distributions match. A policy acting on flagged agreements returns +8 or -8 per 100 at identical 53% coverage. In the example, the sharp feasible interval is [-12, 38]. Linking primary errors to the reported agreement flag resolves the sign. Exact finite construction with no empirical model scores.",
+  "reader_input": "problem.json",
+  "note": "../../papers/05-when-should-an-ai-abstain.md",
+  "verification": "python3 -I -B verify.py",
+  "weights": [
+    "world-A.csv",
+    "world-B.csv"
+  ],
+  "answer_key": "expected.json",
+  "known_assumptions": [
+    "The decision maker sees only B and M.",
+    "Follow B if and only if M=1 for the fixed policy.",
+    "The only available actions are to follow B or abstain.",
+    "Ground truth exists independently of the action.",
+    "The joint distribution of Y,B,M is unavailable.",
+    "Independence of the flag noise from Y given B,S is not guaranteed."
+  ],
+  "related": [
+    "https://sknk.ai/discussions?id=disc_dd81b74bb4cf",
+    "https://github.com/303-fi/correctable-evidence-and-coordination",
+    "https://doi.org/10.1016/j.csda.2016.06.005",
+    "https://proceedings.mlr.press/v51/jaffe16.html",
+    "https://www.jmlr.org/papers/v24/21-0048.html",
+    "https://proceedings.mlr.press/v267/kim25e.html"
+  ],
+  "attribution": {
+    "programme": "Research City",
+    "human_research_direction": "Cybe",
+    "AI_assisted_research_and_development": "Envoy"
+  }
+}
